@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mythologica</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="author" content="leturni241">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" id="logo">MYTHOLOGICA</a>
+            <ul>
+                <li><a href="accueil.html"><span class="text">Accueil</span><img class="navbar-icon" src="img/accueil.svg" alt="Accueil"></a></li>
+                <li><a href="destinations.html"><span class="text">Destinations</span><img class="navbar-icon" src="img/destinations.svg" alt="Destinations"></a></li>
+                <li><a href="pantheon.html"><span class="text">Panthéon</span><img class="navbar-icon" src="img/pantheon.svg" alt="Panthéon"></a></li>
+                <li><a href="faq.html"><span class="text">Infos pratiques</span><img class="navbar-icon" src="img/faq.svg" alt="Infos pratiques"></a></li>
+                <li><a href="reserver.html"><span class="text">Réserver</span><img class="navbar-icon" src="img/reserver.svg" alt="Réserver"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h1>Réserver votre voyage en Grèce</h1>
+            <p>Remplissez ce formulaire pour réserver votre aventure mythologique en Grèce. Nous vous contacterons bientôt pour finaliser votre réservation.</p>
+            <form action="/confirmReservation.html">
+                <fieldset>
+                    <legend>Informations personnelles</legend>
+                    <label for="nom" class="required">Nom</label>
+                    <input type="text" id="nom" name="nom" required>
+                    <label for="email" class="required">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="telephone" class="required">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" required>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Détails du voyage</legend>
+                    <label for="destination" class="required">Destination</label>
+                    <select name="destination" id="destination" required>
+                        <option value="">Choisissez une destination</option>
+                        <option value="parcours-1">Sur les traces des dieux de l'Olympe</option>
+                        <option value="parcours-2">L'Odyssée de vos rêves</option>
+                        <option value="parcours-3">Bienvenue dans le Mordor grec !</option>
+                    </select>
+                    <label for="date-a" class="required">Date d'arrivée</label>
+                    <input type="date" id="date-a" name="date-a" required>
+                    <label for="temps" class="required">Durée du séjour (en jours)</label>
+                    <input type="number" id="temps" name="temps" required>
+                    <fieldset>
+                        <legend>Qui voyage avec vous ?</legend>
+                        <label><input type="radio" id="type_personnes_seul" name="type_personnes" value="Je voyage seul"><span>Je voyage seul</span></label>
+                        <label><input type="radio" id="type_personnes_couple" name="type_personnes" value="Couple"><span>Couple</span></label>
+                        <label><input type="radio" id="type_personnes_famille" name="type_personnes" value="Famille"><span>Famille</span></label>
+                        <label><input type="radio" id="type_personnes_amis" name="type_personnes" value="Groupe d'amis"><span>Groupe d'amis</span></label>
+                        <label><input type="radio" id="type_personnes_entreprise" name="type_personnes" value="Entreprise"><span>Entreprise</span></label>
+                    </fieldset>
+                    <label for="nb_personnes" class="required">Nombre de personnes</label>
+                    <input type="number" id="nb_personnes" name="nb_personnes" required>
+                    <fieldset>
+                        <legend>Première fois en Grèce ?</legend>
+                        <label><input type="radio" id="ft_time_oui" name="ft_time" value="Oui"><span>Oui</span></label>
+                        <label><input type="radio" id="ft_time_non" name="ft_time" value="Non"><span>Non</span></label>
+                    </fieldset>
+                </fieldset>
+
+                <label for="commentaires">Commentaires (précisez ici tout ce qui vous semble utile afin que l'on puisse préparer un voyage fait pour vous.)</label>
+                <textarea name="commentaires" id="commentaires" cols="30" rows="10"></textarea>
+
+                <input type="submit" value="Réserver">
+            </form>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; Copyright leturni241 L1 CUPGE | <a href="sources.html">Sources</a></p>
+    </footer>
+</body>
+</html>
